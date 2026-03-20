@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "plugins": {
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/luciano/.claude/plugins/cache/claude-plugins-official/context7/6b70f99f769f",
+        "version": "6b70f99f769f",
+        "installedAt": "2026-03-17T14:22:44.181Z",
+        "lastUpdated": "2026-03-18T08:23:17.344Z",
+        "gitCommitSha": "78497c524da3762865d47377357c30af5b50d522"
+      }
+    ]
+  }
+}
